@@ -1,0 +1,11 @@
+# Keep the public distribution explicit.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/ESPRESSO-LICENSE
+!/bitcoin-example.mjs
+!/bitcoin-example.test.mjs
+!/espresso-example.json
+!/liquidity.mjs
+!/liquidity.test.mjs
